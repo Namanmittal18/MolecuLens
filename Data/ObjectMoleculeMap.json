@@ -1,0 +1,250 @@
+[
+    {
+        "objectLabel": "bottle",
+        "moleculeIds": [
+            "h2o"
+        ]
+    },
+    {
+        "objectLabel": "water bottle",
+        "moleculeIds": [
+            "h2o"
+        ]
+    },
+    {
+        "objectLabel": "cup",
+        "moleculeIds": [
+            "h2o"
+        ]
+    },
+    {
+        "objectLabel": "glass",
+        "moleculeIds": [
+            "h2o"
+        ]
+    },
+    {
+        "objectLabel": "candle",
+        "moleculeIds": [
+            "co2",
+            "h2o"
+        ]
+    },
+    {
+        "objectLabel": "banana",
+        "moleculeIds": [
+            "glucose"
+        ]
+    },
+    {
+        "objectLabel": "apple",
+        "moleculeIds": [
+            "glucose"
+        ]
+    },
+    {
+        "objectLabel": "orange",
+        "moleculeIds": [
+            "citric_acid"
+        ]
+    },
+    {
+        "objectLabel": "salt shaker",
+        "moleculeIds": [
+            "nacl"
+        ]
+    },
+    {
+        "objectLabel": "sugar bowl",
+        "moleculeIds": [
+            "sucrose"
+        ]
+    },
+    {
+        "objectLabel": "loaf of bread",
+        "moleculeIds": [
+            "sucrose",
+            "co2"
+        ]
+    },
+    {
+        "objectLabel": "bread",
+        "moleculeIds": [
+            "sucrose"
+        ]
+    },
+    {
+        "objectLabel": "vinegar",
+        "moleculeIds": [
+            "acetic_acid"
+        ]
+    },
+    {
+        "objectLabel": "balloon",
+        "moleculeIds": [
+            "he"
+        ]
+    },
+    {
+        "objectLabel": "diamond",
+        "moleculeIds": [
+            "c_diamond"
+        ]
+    },
+    {
+        "objectLabel": "pencil",
+        "moleculeIds": [
+            "c_diamond"
+        ]
+    },
+    {
+        "objectLabel": "book",
+        "moleculeIds": [
+            "cellulose"
+        ]
+    },
+    {
+        "objectLabel": "leaf",
+        "moleculeIds": [
+            "co2",
+            "glucose"
+        ]
+    },
+    {
+        "objectLabel": "plant",
+        "moleculeIds": [
+            "co2",
+            "glucose"
+        ]
+    },
+    {
+        "objectLabel": "flower",
+        "moleculeIds": [
+            "h2o"
+        ]
+    },
+    {
+        "objectLabel": "coffee",
+        "moleculeIds": [
+            "caffeine",
+            "h2o"
+        ]
+    },
+    {
+        "objectLabel": "coffee mug",
+        "moleculeIds": [
+            "caffeine"
+        ]
+    },
+    {
+        "objectLabel": "pill",
+        "moleculeIds": [
+            "aspirin"
+        ]
+    },
+    {
+        "objectLabel": "medicine",
+        "moleculeIds": [
+            "aspirin"
+        ]
+    },
+    {
+        "objectLabel": "egg",
+        "moleculeIds": [
+            "h2o"
+        ]
+    },
+    {
+        "objectLabel": "milk",
+        "moleculeIds": [
+            "h2o",
+            "glucose"
+        ]
+    },
+    {
+        "objectLabel": "lemon",
+        "moleculeIds": [
+            "citric_acid"
+        ]
+    },
+    {
+        "objectLabel": "lime",
+        "moleculeIds": [
+            "citric_acid"
+        ]
+    },
+    {
+        "objectLabel": "iron",
+        "moleculeIds": [
+            "fe2o3"
+        ]
+    },
+    {
+        "objectLabel": "rust",
+        "moleculeIds": [
+            "fe2o3"
+        ]
+    },
+    {
+        "objectLabel": "chalk",
+        "moleculeIds": [
+            "caco3"
+        ]
+    },
+    {
+        "objectLabel": "limestone",
+        "moleculeIds": [
+            "caco3"
+        ]
+    },
+    {
+        "objectLabel": "eggshell",
+        "moleculeIds": [
+            "caco3"
+        ]
+    },
+    {
+        "objectLabel": "seashell",
+        "moleculeIds": [
+            "caco3"
+        ]
+    },
+    {
+        "objectLabel": "baking soda",
+        "moleculeIds": [
+            "nahco3"
+        ]
+    },
+    {
+        "objectLabel": "fire",
+        "moleculeIds": [
+            "co2",
+            "h2o"
+        ]
+    },
+    {
+        "objectLabel": "matches",
+        "moleculeIds": [
+            "co2"
+        ]
+    },
+    {
+        "objectLabel": "pool",
+        "moleculeIds": [
+            "h2o",
+            "cl2"
+        ]
+    },
+    {
+        "objectLabel": "acetone",
+        "moleculeIds": [
+            "acetone"
+        ]
+    },
+    {
+        "objectLabel": "nail polish",
+        "moleculeIds": [
+            "acetone"
+        ]
+    }
+]

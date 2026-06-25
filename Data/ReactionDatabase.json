@@ -1,0 +1,127 @@
+[
+    {
+        "id": "reaction_h2_combustion",
+        "name": "Hydrogen Combustion",
+        "equation": "2H₂ + O₂ → 2H₂O",
+        "kidExplanation": "Two hydrogen molecules and one oxygen molecule crash together in a giant flash of energy — and the only leftover is water!",
+        "reactantIds": [
+            "h2",
+            "h2",
+            "o2"
+        ],
+        "productIds": [
+            "h2o",
+            "h2o"
+        ],
+        "emoji": "💥"
+    },
+    {
+        "id": "reaction_carbonic_acid",
+        "name": "Making Carbonic Acid",
+        "equation": "CO₂ + H₂O → H₂CO₃",
+        "kidExplanation": "This is exactly what happens when CO₂ dissolves in water — it's how fizzy drinks get their bubbles and slight sour taste!",
+        "reactantIds": [
+            "co2",
+            "h2o"
+        ],
+        "productIds": [
+            "h2co3"
+        ],
+        "emoji": "🥤"
+    },
+    {
+        "id": "reaction_nacl_formation",
+        "name": "Salt Formation",
+        "equation": "2Na + Cl₂ → 2NaCl",
+        "kidExplanation": "A silver metal (sodium) and a yellow gas (chlorine) collide and become the white crystals you put on your food — table salt!",
+        "reactantIds": [
+            "na_metal",
+            "na_metal",
+            "cl2"
+        ],
+        "productIds": [
+            "nacl",
+            "nacl"
+        ],
+        "emoji": "🧂"
+    },
+    {
+        "id": "reaction_carbon_combustion",
+        "name": "Carbon Combustion",
+        "equation": "C + O₂ → CO₂",
+        "kidExplanation": "When carbon — like charcoal or wood — burns, it grabs oxygen from the air and becomes carbon dioxide gas!",
+        "reactantIds": [
+            "c_diamond",
+            "o2"
+        ],
+        "productIds": [
+            "co2"
+        ],
+        "emoji": "🔥"
+    },
+    {
+        "id": "reaction_electrolysis",
+        "name": "Splitting Water",
+        "equation": "2H₂O → 2H₂ + O₂",
+        "kidExplanation": "Pass electricity through water and it splits apart into hydrogen and oxygen gas — you can use the hydrogen as fuel!",
+        "reactantIds": [
+            "h2o",
+            "h2o"
+        ],
+        "productIds": [
+            "h2",
+            "h2",
+            "o2"
+        ],
+        "emoji": "⚡"
+    },
+    {
+        "id": "reaction_methane_combustion",
+        "name": "Methane Combustion",
+        "equation": "CH₄ + 2O₂ → CO₂ + 2H₂O",
+        "kidExplanation": "This is what happens on your gas stove! Methane (natural gas) burns in oxygen to make CO₂ and steam — and heat for cooking!",
+        "reactantIds": [
+            "ch4",
+            "o2",
+            "o2"
+        ],
+        "productIds": [
+            "co2",
+            "h2o",
+            "h2o"
+        ],
+        "emoji": "🍳"
+    },
+    {
+        "id": "reaction_haber",
+        "name": "Making Ammonia",
+        "equation": "N₂ + 3H₂ → 2NH₃",
+        "kidExplanation": "This reaction — called the Haber Process — makes ammonia for fertilizers that feed more than half the world's population!",
+        "reactantIds": [
+            "n2",
+            "h2",
+            "h2",
+            "h2"
+        ],
+        "productIds": [
+            "nh3",
+            "nh3"
+        ],
+        "emoji": "🌾"
+    },
+    {
+        "id": "reaction_neutralization",
+        "name": "Acid + Base",
+        "equation": "HCl + NaOH → NaCl + H₂O",
+        "kidExplanation": "Mix an acid with a base and they cancel each other out — making plain salt water! This is called neutralization.",
+        "reactantIds": [
+            "hcl",
+            "naoh"
+        ],
+        "productIds": [
+            "nacl",
+            "h2o"
+        ],
+        "emoji": "🧪"
+    }
+]

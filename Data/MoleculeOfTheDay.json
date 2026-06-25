@@ -1,0 +1,74 @@
+[
+    {
+        "id": "motd_h2o",
+        "moleculeId": "h2o",
+        "headline": "Today: Water — the molecule every living thing on Earth needs to survive.",
+        "funFact": "Your body is about 60% water. Every time your heart beats, water is carrying oxygen and nutrients to your cells. Without me, there's no life — anywhere in the universe we know of."
+    },
+    {
+        "id": "motd_co2",
+        "moleculeId": "co2",
+        "headline": "Today: Carbon Dioxide — you breathe me out, plants breathe me in.",
+        "funFact": "Every year, trees and plants pull about 2.6 billion tons of CO₂ out of the atmosphere. They split me apart using sunlight and turn the carbon into wood, leaves, and fruit. That's photosynthesis — solar-powered chemistry!"
+    },
+    {
+        "id": "motd_caffeine",
+        "moleculeId": "caffeine",
+        "headline": "Today: Caffeine — the molecule that wakes up the world every morning.",
+        "funFact": "About 2 billion cups of coffee are consumed every day on Earth. Caffeine works by fitting into receptors in your brain that are meant for a 'sleepy' chemical called adenosine — blocking it and making you feel awake!"
+    },
+    {
+        "id": "motd_glucose",
+        "moleculeId": "glucose",
+        "headline": "Today: Glucose — the fuel your brain runs on right now.",
+        "funFact": "Your brain uses about 120 grams of glucose every single day — even when you're just sitting still! When you eat pasta or bread, your body breaks it down into glucose molecules that power every thought you have."
+    },
+    {
+        "id": "motd_nacl",
+        "moleculeId": "nacl",
+        "headline": "Today: Salt — a metal plus a poison, somehow perfect on chips.",
+        "funFact": "Sodium alone is a soft metal that explodes in water. Chlorine alone is a toxic yellow gas. But bond them together and you get harmless white crystals that your body needs to survive. Chemistry is wild."
+    },
+    {
+        "id": "motd_o2",
+        "moleculeId": "o2",
+        "headline": "Today: Oxygen — the gas that lets you think, move, and exist.",
+        "funFact": "You breathe about 23,000 times a day, each time pulling oxygen into your lungs. Your blood cells grab individual O₂ molecules and carry them to every cell in your body. Without oxygen, brain cells start dying in just 4–6 minutes."
+    },
+    {
+        "id": "motd_ch4",
+        "moleculeId": "ch4",
+        "headline": "Today: Methane — the gas that cooks your food (and warms the planet).",
+        "funFact": "Natural gas — the stuff in gas stoves — is mostly methane. But here's the wild part: cows produce enormous amounts of methane when they digest grass. There are 1 billion cows on Earth, and their methane is a real climate concern!"
+    },
+    {
+        "id": "motd_nh3",
+        "moleculeId": "nh3",
+        "headline": "Today: Ammonia — the molecule that feeds 4 billion people.",
+        "funFact": "The Haber-Bosch process — which makes ammonia from nitrogen and hydrogen — is considered one of the most important inventions in history. Without the fertilizers made from ammonia, we couldn't grow enough food for half the world."
+    },
+    {
+        "id": "motd_o3",
+        "moleculeId": "o3",
+        "headline": "Today: Ozone — Earth's sunscreen, 15 miles above your head.",
+        "funFact": "The ozone layer in the stratosphere absorbs about 97–99% of the UV radiation from the sun. Without it, most life on Earth's surface would be fried. In the 1980s, scientists discovered a hole in it — and the world banned the chemicals causing it!"
+    },
+    {
+        "id": "motd_fe2o3",
+        "moleculeId": "fe2o3",
+        "headline": "Today: Rust — the reason Mars is red.",
+        "funFact": "Iron oxide (rust) covers the surface of Mars. Billions of years ago, Mars may have had liquid water and oxygen — and the iron on its surface rusted, turning the whole planet red. Mars is literally one big rusty rock."
+    },
+    {
+        "id": "motd_nacl_2",
+        "moleculeId": "caco3",
+        "headline": "Today: Calcium Carbonate — in chalk, in cliffs, and in your bones.",
+        "funFact": "The white cliffs of Dover in England are made of trillions of tiny calcium carbonate shells from ancient sea creatures that died 70 million years ago. The same molecule is in chalk, limestone, marble, antacid tablets, and snail shells."
+    },
+    {
+        "id": "motd_aspirin",
+        "moleculeId": "aspirin",
+        "headline": "Today: Aspirin — one of humanity's oldest and most useful medicines.",
+        "funFact": "Aspirin was first extracted from willow bark — ancient Egyptians and Greeks used willow bark tea to treat pain thousands of years ago! In 1897, a chemist at Bayer finally synthesized the pure molecule, and aspirin was born."
+    }
+]

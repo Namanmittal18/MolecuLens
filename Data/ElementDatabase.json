@@ -1,0 +1,232 @@
+[
+  {
+    "id": "H",
+    "symbol": "H",
+    "atomicNumber": 1,
+    "name": "Hydrogen",
+    "cpkColorHex": "#FFFFFF",
+    "vanDerWaalsRadius": 1.20,
+    "kidFact": "Hydrogen is the lightest and most common element in the universe — stars are basically giant balls of burning hydrogen!",
+    "appearsIn": ["water", "your body", "the sun", "rocket fuel"]
+  },
+  {
+    "id": "He",
+    "symbol": "He",
+    "atomicNumber": 2,
+    "name": "Helium",
+    "cpkColorHex": "#D9FFFF",
+    "vanDerWaalsRadius": 1.40,
+    "kidFact": "Helium is so light it floats — that's why it makes balloons rise up into the sky!",
+    "appearsIn": ["balloons", "blimps", "the sun", "MRI machines"]
+  },
+  {
+    "id": "C",
+    "symbol": "C",
+    "atomicNumber": 6,
+    "name": "Carbon",
+    "cpkColorHex": "#404040",
+    "vanDerWaalsRadius": 1.70,
+    "kidFact": "Carbon is the building block of ALL life — every living thing on Earth is made of carbon. It's also in diamonds and pencil lead!",
+    "appearsIn": ["your body", "diamonds", "pencils", "coal", "CO2"]
+  },
+  {
+    "id": "N",
+    "symbol": "N",
+    "atomicNumber": 7,
+    "name": "Nitrogen",
+    "cpkColorHex": "#3050F8",
+    "vanDerWaalsRadius": 1.55,
+    "kidFact": "Almost 78% of the air you breathe is nitrogen! It's also used in liquid nitrogen to freeze things super fast.",
+    "appearsIn": ["air", "fertilizer", "your DNA", "liquid nitrogen"]
+  },
+  {
+    "id": "O",
+    "symbol": "O",
+    "atomicNumber": 8,
+    "name": "Oxygen",
+    "cpkColorHex": "#FF0D0D",
+    "vanDerWaalsRadius": 1.52,
+    "kidFact": "Oxygen is what you breathe to stay alive. When things burn, they're actually reacting with oxygen at super high speed!",
+    "appearsIn": ["air", "water", "your blood", "fire"]
+  },
+  {
+    "id": "F",
+    "symbol": "F",
+    "atomicNumber": 9,
+    "name": "Fluorine",
+    "cpkColorHex": "#90E050",
+    "vanDerWaalsRadius": 1.47,
+    "kidFact": "Fluorine is in toothpaste! It helps protect your teeth from cavities.",
+    "appearsIn": ["toothpaste", "Teflon (non-stick pans)", "drinking water"]
+  },
+  {
+    "id": "Ne",
+    "symbol": "Ne",
+    "atomicNumber": 10,
+    "name": "Neon",
+    "cpkColorHex": "#B3E3F5",
+    "vanDerWaalsRadius": 1.54,
+    "kidFact": "Neon glows bright orange-red when electricity passes through it — that's how neon signs work!",
+    "appearsIn": ["neon signs", "lasers", "the air (tiny amounts)"]
+  },
+  {
+    "id": "Na",
+    "symbol": "Na",
+    "atomicNumber": 11,
+    "name": "Sodium",
+    "cpkColorHex": "#AB5CF2",
+    "vanDerWaalsRadius": 2.27,
+    "kidFact": "Sodium is the 'Na' in NaCl — table salt! On its own it's a soft metal that explodes when it touches water.",
+    "appearsIn": ["table salt", "your blood", "baking soda"]
+  },
+  {
+    "id": "Mg",
+    "symbol": "Mg",
+    "atomicNumber": 12,
+    "name": "Magnesium",
+    "cpkColorHex": "#8AFF00",
+    "vanDerWaalsRadius": 1.73,
+    "kidFact": "Magnesium burns with a brilliant white light — it's used in fireworks and flares!",
+    "appearsIn": ["fireworks", "your bones", "green plants (chlorophyll)"]
+  },
+  {
+    "id": "Al",
+    "symbol": "Al",
+    "atomicNumber": 13,
+    "name": "Aluminum",
+    "cpkColorHex": "#BFA6A6",
+    "vanDerWaalsRadius": 1.84,
+    "kidFact": "Aluminum cans are made from the most abundant metal in Earth's crust. It's incredibly light AND strong!",
+    "appearsIn": ["cans", "foil", "airplanes", "bikes"]
+  },
+  {
+    "id": "P",
+    "symbol": "P",
+    "atomicNumber": 15,
+    "name": "Phosphorus",
+    "cpkColorHex": "#FF8000",
+    "vanDerWaalsRadius": 1.80,
+    "kidFact": "Phosphorus is in your bones and teeth — every bone in your body has phosphorus in it!",
+    "appearsIn": ["your bones", "DNA", "fertilizer", "match heads"]
+  },
+  {
+    "id": "S",
+    "symbol": "S",
+    "atomicNumber": 16,
+    "name": "Sulfur",
+    "cpkColorHex": "#FFFF30",
+    "vanDerWaalsRadius": 1.80,
+    "kidFact": "Sulfur smells like rotten eggs — but it's also found in your hair and nails!",
+    "appearsIn": ["your hair", "rubber", "gunpowder", "volcanoes"]
+  },
+  {
+    "id": "Cl",
+    "symbol": "Cl",
+    "atomicNumber": 17,
+    "name": "Chlorine",
+    "cpkColorHex": "#1FF01F",
+    "vanDerWaalsRadius": 1.75,
+    "kidFact": "Chlorine keeps swimming pools clean! It kills bacteria in water so you don't get sick.",
+    "appearsIn": ["swimming pools", "table salt", "bleach", "PVC plastic"]
+  },
+  {
+    "id": "Ar",
+    "symbol": "Ar",
+    "atomicNumber": 18,
+    "name": "Argon",
+    "cpkColorHex": "#80D1E3",
+    "vanDerWaalsRadius": 1.88,
+    "kidFact": "Argon is a 'noble gas' — it doesn't react with anything. It fills light bulbs to protect the filament!",
+    "appearsIn": ["light bulbs", "welding", "the air (1%)"]
+  },
+  {
+    "id": "Ca",
+    "symbol": "Ca",
+    "atomicNumber": 20,
+    "name": "Calcium",
+    "cpkColorHex": "#3DFF00",
+    "vanDerWaalsRadius": 2.31,
+    "kidFact": "Calcium makes your bones and teeth hard and strong. Milk has lots of calcium in it!",
+    "appearsIn": ["your bones", "milk", "chalk", "limestone", "seashells"]
+  },
+  {
+    "id": "Fe",
+    "symbol": "Fe",
+    "atomicNumber": 26,
+    "name": "Iron",
+    "cpkColorHex": "#E06633",
+    "vanDerWaalsRadius": 2.04,
+    "kidFact": "Iron in your blood carries oxygen around your body — that's why blood looks red!",
+    "appearsIn": ["your blood", "steel", "bridges", "magnets"]
+  },
+  {
+    "id": "Cu",
+    "symbol": "Cu",
+    "atomicNumber": 29,
+    "name": "Copper",
+    "cpkColorHex": "#C88033",
+    "vanDerWaalsRadius": 1.96,
+    "kidFact": "Copper turns green when it gets old — that's why old statues and rooftops look blue-green!",
+    "appearsIn": ["coins", "wires", "pipes", "the Statue of Liberty"]
+  },
+  {
+    "id": "Zn",
+    "symbol": "Zn",
+    "atomicNumber": 30,
+    "name": "Zinc",
+    "cpkColorHex": "#7D80B0",
+    "vanDerWaalsRadius": 2.01,
+    "kidFact": "Zinc helps your immune system fight off colds. It's also used to coat steel so it doesn't rust!",
+    "appearsIn": ["sunscreen", "batteries", "your immune system"]
+  },
+  {
+    "id": "Br",
+    "symbol": "Br",
+    "atomicNumber": 35,
+    "name": "Bromine",
+    "cpkColorHex": "#A62929",
+    "vanDerWaalsRadius": 1.85,
+    "kidFact": "Bromine is one of only two elements that's a liquid at room temperature — and it's dark red!",
+    "appearsIn": ["flame retardants", "photography", "swimming pools (sometimes)"]
+  },
+  {
+    "id": "Ag",
+    "symbol": "Ag",
+    "atomicNumber": 47,
+    "name": "Silver",
+    "cpkColorHex": "#C0C0C0",
+    "vanDerWaalsRadius": 2.11,
+    "kidFact": "Silver is the best conductor of electricity of all the metals — and it naturally kills bacteria!",
+    "appearsIn": ["jewelry", "mirrors", "old photographs", "antibacterial bandages"]
+  },
+  {
+    "id": "I",
+    "symbol": "I",
+    "atomicNumber": 53,
+    "name": "Iodine",
+    "cpkColorHex": "#940094",
+    "vanDerWaalsRadius": 1.98,
+    "kidFact": "Iodine is added to table salt to keep your thyroid healthy — that's why it's called 'iodized salt'!",
+    "appearsIn": ["iodized salt", "antiseptics", "your thyroid gland"]
+  },
+  {
+    "id": "Pt",
+    "symbol": "Pt",
+    "atomicNumber": 78,
+    "name": "Platinum",
+    "cpkColorHex": "#D0D0E0",
+    "vanDerWaalsRadius": 2.13,
+    "kidFact": "Platinum is rarer than gold and is used in car exhausts to clean up pollution — and in expensive jewelry!",
+    "appearsIn": ["car catalytic converters", "jewelry", "cancer medicine"]
+  },
+  {
+    "id": "Au",
+    "symbol": "Au",
+    "atomicNumber": 79,
+    "name": "Gold",
+    "cpkColorHex": "#FFD123",
+    "vanDerWaalsRadius": 2.14,
+    "kidFact": "Gold never tarnishes or rusts — that's why people have treasured it throughout all of history!",
+    "appearsIn": ["jewelry", "electronics", "teeth fillings", "the Olympic gold medal (a tiny bit)"]
+  }
+]

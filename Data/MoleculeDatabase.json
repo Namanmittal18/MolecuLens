@@ -1,0 +1,2290 @@
+[
+    {
+        "id": "h2o",
+        "formula": "H2O",
+        "commonName": "Water",
+        "category": "kitchen",
+        "story": "You drink about 2 liters of me every day. I'm in every cell in your body, fall from the sky as rain, and cover 71% of Earth. Everything alive needs me.",
+        "geometry": "bent",
+        "atoms": [
+            {
+                "id": 0,
+                "element": "O",
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            {
+                "id": 1,
+                "element": "H",
+                "x": 0.96,
+                "y": 0.0,
+                "z": 0.0
+            },
+            {
+                "id": 2,
+                "element": "H",
+                "x": -0.28,
+                "y": 0.93,
+                "z": 0.0
+            }
+        ],
+        "bonds": [
+            {
+                "from": 0,
+                "to": 1,
+                "type": "single"
+            },
+            {
+                "from": 0,
+                "to": 2,
+                "type": "single"
+            }
+        ]
+    },
+    {
+        "id": "co2",
+        "formula": "CO2",
+        "commonName": "Carbon Dioxide",
+        "category": "air",
+        "story": "Every time you breathe out, you release me. Plants breathe me IN to make food using sunlight. Too much of me in the atmosphere traps heat — that's climate change.",
+        "geometry": "linear",
+        "atoms": [
+            {
+                "id": 0,
+                "element": "C",
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            {
+                "id": 1,
+                "element": "O",
+                "x": 1.16,
+                "y": 0.0,
+                "z": 0.0
+            },
+            {
+                "id": 2,
+                "element": "O",
+                "x": -1.16,
+                "y": 0.0,
+                "z": 0.0
+            }
+        ],
+        "bonds": [
+            {
+                "from": 0,
+                "to": 1,
+                "type": "double"
+            },
+            {
+                "from": 0,
+                "to": 2,
+                "type": "double"
+            }
+        ]
+    },
+    {
+        "id": "nacl",
+        "formula": "NaCl",
+        "commonName": "Table Salt",
+        "category": "kitchen",
+        "story": "I'm made from a metal that explodes in water (sodium) and a poisonous gas (chlorine). Together we become the magical white crystals you put on your food.",
+        "geometry": "linear",
+        "atoms": [
+            {
+                "id": 0,
+                "element": "Na",
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            {
+                "id": 1,
+                "element": "Cl",
+                "x": 2.36,
+                "y": 0.0,
+                "z": 0.0
+            }
+        ],
+        "bonds": [
+            {
+                "from": 0,
+                "to": 1,
+                "type": "single"
+            }
+        ]
+    },
+    {
+        "id": "o2",
+        "formula": "O2",
+        "commonName": "Oxygen",
+        "category": "air",
+        "story": "I'm the gas that keeps you alive — you breathe me in about 23,000 times a day. I'm also what makes fire burn. Without me, nothing on Earth could live.",
+        "geometry": "linear",
+        "atoms": [
+            {
+                "id": 0,
+                "element": "O",
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            {
+                "id": 1,
+                "element": "O",
+                "x": 1.21,
+                "y": 0.0,
+                "z": 0.0
+            }
+        ],
+        "bonds": [
+            {
+                "from": 0,
+                "to": 1,
+                "type": "double"
+            }
+        ]
+    },
+    {
+        "id": "n2",
+        "formula": "N2",
+        "commonName": "Nitrogen Gas",
+        "category": "air",
+        "story": "I make up 78% of the air around you. Liquid nitrogen is so cold (-196°C) it instantly freezes anything it touches. I'm also in every protein in your body.",
+        "geometry": "linear",
+        "atoms": [
+            {
+                "id": 0,
+                "element": "N",
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            {
+                "id": 1,
+                "element": "N",
+                "x": 1.10,
+                "y": 0.0,
+                "z": 0.0
+            }
+        ],
+        "bonds": [
+            {
+                "from": 0,
+                "to": 1,
+                "type": "triple"
+            }
+        ]
+    },
+    {
+        "id": "h2",
+        "formula": "H2",
+        "commonName": "Hydrogen Gas",
+        "category": "air",
+        "story": "I'm the lightest element in the universe. Stars are basically giant balls of burning hydrogen. Scientists want to use me as clean fuel — I burn and only make water!",
+        "geometry": "linear",
+        "atoms": [
+            {
+                "id": 0,
+                "element": "H",
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            {
+                "id": 1,
+                "element": "H",
+                "x": 0.74,
+                "y": 0.0,
+                "z": 0.0
+            }
+        ],
+        "bonds": [
+            {
+                "from": 0,
+                "to": 1,
+                "type": "single"
+            }
+        ]
+    },
+    {
+        "id": "ch4",
+        "formula": "CH4",
+        "commonName": "Methane",
+        "category": "nature",
+        "story": "I'm natural gas — I power stoves and heaters. Cows also produce me when they digest food. I'm a potent greenhouse gas, so leaking gas pipelines are bad news for the planet.",
+        "geometry": "tetrahedral",
+        "atoms": [
+            {
+                "id": 0,
+                "element": "C",
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            {
+                "id": 1,
+                "element": "H",
+                "x": 0.63,
+                "y": 0.63,
+                "z": 0.63
+            },
+            {
+                "id": 2,
+                "element": "H",
+                "x": -0.63,
+                "y": -0.63,
+                "z": 0.63
+            },
+            {
+                "id": 3,
+                "element": "H",
+                "x": -0.63,
+                "y": 0.63,
+                "z": -0.63
+            },
+            {
+                "id": 4,
+                "element": "H",
+                "x": 0.63,
+                "y": -0.63,
+                "z": -0.63
+            }
+        ],
+        "bonds": [
+            {
+                "from": 0,
+                "to": 1,
+                "type": "single"
+            },
+            {
+                "from": 0,
+                "to": 2,
+                "type": "single"
+            },
+            {
+                "from": 0,
+                "to": 3,
+                "type": "single"
+            },
+            {
+                "from": 0,
+                "to": 4,
+                "type": "single"
+            }
+        ]
+    },
+    {
+        "id": "nh3",
+        "formula": "NH3",
+        "commonName": "Ammonia",
+        "category": "nature",
+        "story": "I smell strong and sharp — like cleaning products. But I'm incredibly important: I'm used to make fertilizers that feed more than half the world's people.",
+        "geometry": "trigonal_pyramidal",
+        "atoms": [
+            {
+                "id": 0,
+                "element": "N",
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            {
+                "id": 1,
+                "element": "H",
+                "x": 0.94,
+                "y": 0.0,
+                "z": -0.33
+            },
+            {
+                "id": 2,
+                "element": "H",
+                "x": -0.47,
+                "y": 0.82,
+                "z": -0.33
+            },
+            {
+                "id": 3,
+                "element": "H",
+                "x": -0.47,
+                "y": -0.82,
+                "z": -0.33
+            }
+        ],
+        "bonds": [
+            {
+                "from": 0,
+                "to": 1,
+                "type": "single"
+            },
+            {
+                "from": 0,
+                "to": 2,
+                "type": "single"
+            },
+            {
+                "from": 0,
+                "to": 3,
+                "type": "single"
+            }
+        ]
+    },
+    {
+        "id": "glucose",
+        "formula": "C6H12O6",
+        "commonName": "Glucose",
+        "category": "body",
+        "story": "I'm the main fuel for your brain and muscles! When you eat carbohydrates, your body breaks them down into me. Bananas, bread, pasta — all delivering glucose to power your day.",
+        "geometry": "ring",
+        "atoms": [
+            {
+                "id": 0,
+                "element": "C",
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            {
+                "id": 1,
+                "element": "C",
+                "x": 1.54,
+                "y": 0.0,
+                "z": 0.0
+            },
+            {
+                "id": 2,
+                "element": "C",
+                "x": 2.31,
+                "y": 1.26,
+                "z": 0.0
+            },
+            {
+                "id": 3,
+                "element": "C",
+                "x": 1.54,
+                "y": 2.52,
+                "z": 0.0
+            },
+            {
+                "id": 4,
+                "element": "C",
+                "x": 0.0,
+                "y": 2.52,
+                "z": 0.0
+            },
+            {
+                "id": 5,
+                "element": "O",
+                "x": -0.77,
+                "y": 1.26,
+                "z": 0.0
+            },
+            {
+                "id": 6,
+                "element": "O",
+                "x": -0.5,
+                "y": -1.0,
+                "z": 0.0
+            },
+            {
+                "id": 7,
+                "element": "O",
+                "x": 2.04,
+                "y": -1.0,
+                "z": 0.0
+            },
+            {
+                "id": 8,
+                "element": "O",
+                "x": 3.85,
+                "y": 1.26,
+                "z": 0.0
+            },
+            {
+                "id": 9,
+                "element": "O",
+                "x": 2.31,
+                "y": 3.78,
+                "z": 0.0
+            },
+            {
+                "id": 10,
+                "element": "O",
+                "x": -0.5,
+                "y": 3.52,
+                "z": 0.0
+            },
+            {
+                "id": 11,
+                "element": "H",
+                "x": -0.38,
+                "y": -0.5,
+                "z": 0.89
+            },
+            {
+                "id": 12,
+                "element": "H",
+                "x": 1.92,
+                "y": -0.5,
+                "z": 0.89
+            },
+            {
+                "id": 13,
+                "element": "H",
+                "x": 2.69,
+                "y": 0.76,
+                "z": 0.89
+            },
+            {
+                "id": 14,
+                "element": "H",
+                "x": 1.92,
+                "y": 3.02,
+                "z": 0.89
+            },
+            {
+                "id": 15,
+                "element": "H",
+                "x": -0.38,
+                "y": 3.02,
+                "z": 0.89
+            },
+            {
+                "id": 16,
+                "element": "H",
+                "x": -1.48,
+                "y": -1.0,
+                "z": 0.0
+            },
+            {
+                "id": 17,
+                "element": "H",
+                "x": 4.23,
+                "y": 1.76,
+                "z": 0.0
+            }
+        ],
+        "bonds": [
+            {
+                "from": 0,
+                "to": 1,
+                "type": "single"
+            },
+            {
+                "from": 1,
+                "to": 2,
+                "type": "single"
+            },
+            {
+                "from": 2,
+                "to": 3,
+                "type": "single"
+            },
+            {
+                "from": 3,
+                "to": 4,
+                "type": "single"
+            },
+            {
+                "from": 4,
+                "to": 5,
+                "type": "single"
+            },
+            {
+                "from": 5,
+                "to": 0,
+                "type": "single"
+            },
+            {
+                "from": 0,
+                "to": 6,
+                "type": "single"
+            },
+            {
+                "from": 1,
+                "to": 7,
+                "type": "single"
+            },
+            {
+                "from": 2,
+                "to": 8,
+                "type": "single"
+            },
+            {
+                "from": 3,
+                "to": 9,
+                "type": "single"
+            },
+            {
+                "from": 4,
+                "to": 10,
+                "type": "single"
+            }
+        ]
+    },
+    {
+        "id": "caffeine",
+        "formula": "C8H10N4O2",
+        "commonName": "Caffeine",
+        "category": "body",
+        "story": "I'm what makes coffee work! I block the receptors in your brain that make you feel sleepy. I'm in coffee, tea, chocolate, and energy drinks — one of the most consumed drugs on Earth.",
+        "geometry": "ring",
+        "atoms": [
+            {
+                "id": 0,
+                "element": "N",
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            {
+                "id": 1,
+                "element": "C",
+                "x": 1.38,
+                "y": 0.0,
+                "z": 0.0
+            },
+            {
+                "id": 2,
+                "element": "N",
+                "x": 2.07,
+                "y": 1.20,
+                "z": 0.0
+            },
+            {
+                "id": 3,
+                "element": "C",
+                "x": 1.38,
+                "y": 2.40,
+                "z": 0.0
+            },
+            {
+                "id": 4,
+                "element": "C",
+                "x": 0.0,
+                "y": 2.40,
+                "z": 0.0
+            },
+            {
+                "id": 5,
+                "element": "C",
+                "x": -0.69,
+                "y": 1.20,
+                "z": 0.0
+            },
+            {
+                "id": 6,
+                "element": "N",
+                "x": 2.07,
+                "y": 3.60,
+                "z": 0.0
+            },
+            {
+                "id": 7,
+                "element": "C",
+                "x": 1.38,
+                "y": 4.80,
+                "z": 0.0
+            },
+            {
+                "id": 8,
+                "element": "N",
+                "x": 0.0,
+                "y": 4.80,
+                "z": 0.0
+            },
+            {
+                "id": 9,
+                "element": "O",
+                "x": 2.07,
+                "y": -1.20,
+                "z": 0.0
+            },
+            {
+                "id": 10,
+                "element": "O",
+                "x": -2.07,
+                "y": 1.20,
+                "z": 0.0
+            },
+            {
+                "id": 11,
+                "element": "C",
+                "x": -0.69,
+                "y": -1.20,
+                "z": 0.0
+            },
+            {
+                "id": 12,
+                "element": "C",
+                "x": -0.69,
+                "y": 3.60,
+                "z": 0.0
+            },
+            {
+                "id": 13,
+                "element": "C",
+                "x": 3.5,
+                "y": 3.60,
+                "z": 0.0
+            }
+        ],
+        "bonds": [
+            {
+                "from": 0,
+                "to": 1,
+                "type": "single"
+            },
+            {
+                "from": 1,
+                "to": 2,
+                "type": "double"
+            },
+            {
+                "from": 2,
+                "to": 3,
+                "type": "single"
+            },
+            {
+                "from": 3,
+                "to": 4,
+                "type": "double"
+            },
+            {
+                "from": 4,
+                "to": 5,
+                "type": "single"
+            },
+            {
+                "from": 5,
+                "to": 0,
+                "type": "double"
+            },
+            {
+                "from": 3,
+                "to": 6,
+                "type": "single"
+            },
+            {
+                "from": 6,
+                "to": 7,
+                "type": "single"
+            },
+            {
+                "from": 7,
+                "to": 8,
+                "type": "double"
+            },
+            {
+                "from": 8,
+                "to": 4,
+                "type": "single"
+            },
+            {
+                "from": 1,
+                "to": 9,
+                "type": "single"
+            },
+            {
+                "from": 5,
+                "to": 10,
+                "type": "single"
+            },
+            {
+                "from": 0,
+                "to": 11,
+                "type": "single"
+            },
+            {
+                "from": 8,
+                "to": 12,
+                "type": "single"
+            },
+            {
+                "from": 6,
+                "to": 13,
+                "type": "single"
+            }
+        ]
+    },
+    {
+        "id": "o3",
+        "formula": "O3",
+        "commonName": "Ozone",
+        "category": "air",
+        "story": "High in the atmosphere I form a shield that blocks harmful UV rays from the sun. Close to the ground I'm pollution from car exhaust. I smell faintly like a thunderstorm!",
+        "geometry": "bent",
+        "atoms": [
+            {
+                "id": 0,
+                "element": "O",
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            {
+                "id": 1,
+                "element": "O",
+                "x": 1.28,
+                "y": 0.0,
+                "z": 0.0
+            },
+            {
+                "id": 2,
+                "element": "O",
+                "x": -0.64,
+                "y": 1.11,
+                "z": 0.0
+            }
+        ],
+        "bonds": [
+            {
+                "from": 0,
+                "to": 1,
+                "type": "single"
+            },
+            {
+                "from": 0,
+                "to": 2,
+                "type": "double"
+            }
+        ]
+    },
+    {
+        "id": "he",
+        "formula": "He",
+        "commonName": "Helium",
+        "category": "famous",
+        "story": "I'm the only element first discovered in the SUN — not on Earth! I'm so light that any helium released into the air floats away into space forever.",
+        "geometry": "atom",
+        "atoms": [
+            {
+                "id": 0,
+                "element": "He",
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        ],
+        "bonds": []
+    },
+    {
+        "id": "c_diamond",
+        "formula": "C",
+        "commonName": "Carbon (Diamond)",
+        "category": "famous",
+        "story": "I'm a single carbon atom — the same atom in diamonds, pencils, coal, and every living creature. Carbon forms more different compounds than any other element. I am the atom of life.",
+        "geometry": "atom",
+        "atoms": [
+            {
+                "id": 0,
+                "element": "C",
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        ],
+        "bonds": []
+    },
+    {
+        "id": "na_metal",
+        "formula": "Na",
+        "commonName": "Sodium",
+        "category": "famous",
+        "story": "I'm a soft metal that reacts violently when it touches water — releasing hydrogen gas! Bonded to chlorine, I become the salt on your dinner table.",
+        "geometry": "atom",
+        "atoms": [
+            {
+                "id": 0,
+                "element": "Na",
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        ],
+        "bonds": []
+    },
+    {
+        "id": "so2",
+        "formula": "SO2",
+        "commonName": "Sulfur Dioxide",
+        "category": "nature",
+        "story": "I'm released by volcanoes and burning coal. I dissolve in rain to form acid rain, which can damage forests and buildings. I'm also used to preserve dried fruit and wine.",
+        "geometry": "bent",
+        "atoms": [
+            {
+                "id": 0,
+                "element": "S",
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            {
+                "id": 1,
+                "element": "O",
+                "x": 1.43,
+                "y": 0.0,
+                "z": 0.0
+            },
+            {
+                "id": 2,
+                "element": "O",
+                "x": -0.62,
+                "y": 1.24,
+                "z": 0.0
+            }
+        ],
+        "bonds": [
+            {
+                "from": 0,
+                "to": 1,
+                "type": "double"
+            },
+            {
+                "from": 0,
+                "to": 2,
+                "type": "double"
+            }
+        ]
+    },
+    {
+        "id": "hno3",
+        "formula": "HNO3",
+        "commonName": "Nitric Acid",
+        "category": "nature",
+        "story": "I'm used to make fertilizers and explosives. I can dissolve most metals. Lightning actually makes tiny amounts of me in the atmosphere during thunderstorms!",
+        "geometry": "trigonal_planar",
+        "atoms": [
+            {
+                "id": 0,
+                "element": "H",
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            {
+                "id": 1,
+                "element": "O",
+                "x": 0.96,
+                "y": 0.0,
+                "z": 0.0
+            },
+            {
+                "id": 2,
+                "element": "N",
+                "x": 1.40,
+                "y": 1.20,
+                "z": 0.0
+            },
+            {
+                "id": 3,
+                "element": "O",
+                "x": 0.5,
+                "y": 2.20,
+                "z": 0.0
+            },
+            {
+                "id": 4,
+                "element": "O",
+                "x": 2.80,
+                "y": 1.20,
+                "z": 0.0
+            }
+        ],
+        "bonds": [
+            {
+                "from": 0,
+                "to": 1,
+                "type": "single"
+            },
+            {
+                "from": 1,
+                "to": 2,
+                "type": "single"
+            },
+            {
+                "from": 2,
+                "to": 3,
+                "type": "double"
+            },
+            {
+                "from": 2,
+                "to": 4,
+                "type": "single"
+            }
+        ]
+    },
+    {
+        "id": "h2o2",
+        "formula": "H2O2",
+        "commonName": "Hydrogen Peroxide",
+        "category": "kitchen",
+        "story": "I look just like water but have an extra oxygen atom. I'm a powerful disinfectant you may have used to clean a cut. Your own white blood cells make me to kill bacteria!",
+        "geometry": "bent",
+        "atoms": [
+            {
+                "id": 0,
+                "element": "H",
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            {
+                "id": 1,
+                "element": "O",
+                "x": 0.97,
+                "y": 0.0,
+                "z": 0.0
+            },
+            {
+                "id": 2,
+                "element": "O",
+                "x": 1.45,
+                "y": 1.32,
+                "z": 0.0
+            },
+            {
+                "id": 3,
+                "element": "H",
+                "x": 0.48,
+                "y": 2.29,
+                "z": 0.0
+            }
+        ],
+        "bonds": [
+            {
+                "from": 0,
+                "to": 1,
+                "type": "single"
+            },
+            {
+                "from": 1,
+                "to": 2,
+                "type": "single"
+            },
+            {
+                "from": 2,
+                "to": 3,
+                "type": "single"
+            }
+        ]
+    },
+    {
+        "id": "co",
+        "formula": "CO",
+        "commonName": "Carbon Monoxide",
+        "category": "nature",
+        "story": "I'm colorless, odorless, and dangerous — that's why CO detectors exist in homes. I bond to hemoglobin 200× more tightly than oxygen, blocking your blood from carrying oxygen.",
+        "geometry": "linear",
+        "atoms": [
+            {
+                "id": 0,
+                "element": "C",
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            {
+                "id": 1,
+                "element": "O",
+                "x": 1.13,
+                "y": 0.0,
+                "z": 0.0
+            }
+        ],
+        "bonds": [
+            {
+                "from": 0,
+                "to": 1,
+                "type": "triple"
+            }
+        ]
+    },
+    {
+        "id": "hcl",
+        "formula": "HCl",
+        "commonName": "Hydrochloric Acid",
+        "category": "body",
+        "story": "Your stomach makes me to digest food! I break down proteins and kill most bacteria you swallow. I'm also used to clean metal surfaces in industry.",
+        "geometry": "linear",
+        "atoms": [
+            {
+                "id": 0,
+                "element": "H",
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            {
+                "id": 1,
+                "element": "Cl",
+                "x": 1.27,
+                "y": 0.0,
+                "z": 0.0
+            }
+        ],
+        "bonds": [
+            {
+                "from": 0,
+                "to": 1,
+                "type": "single"
+            }
+        ]
+    },
+    {
+        "id": "naoh",
+        "formula": "NaOH",
+        "commonName": "Sodium Hydroxide (Lye)",
+        "category": "kitchen",
+        "story": "I'm a powerful base used to make soap, drain cleaners, and paper. When I touch an acid, we completely cancel each other out in a reaction called neutralization.",
+        "geometry": "linear",
+        "atoms": [
+            {
+                "id": 0,
+                "element": "Na",
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            {
+                "id": 1,
+                "element": "O",
+                "x": 2.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            {
+                "id": 2,
+                "element": "H",
+                "x": 2.97,
+                "y": 0.0,
+                "z": 0.0
+            }
+        ],
+        "bonds": [
+            {
+                "from": 0,
+                "to": 1,
+                "type": "single"
+            },
+            {
+                "from": 1,
+                "to": 2,
+                "type": "single"
+            }
+        ]
+    },
+    {
+        "id": "caco3",
+        "formula": "CaCO3",
+        "commonName": "Calcium Carbonate",
+        "category": "nature",
+        "story": "I'm limestone, chalk, marble, eggshells, and seashells — all the same molecule! When acid rain falls on me, I dissolve. I'm also the white stuff in antacid tablets.",
+        "geometry": "trigonal_planar",
+        "atoms": [
+            {
+                "id": 0,
+                "element": "Ca",
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            {
+                "id": 1,
+                "element": "C",
+                "x": 2.5,
+                "y": 0.0,
+                "z": 0.0
+            },
+            {
+                "id": 2,
+                "element": "O",
+                "x": 3.66,
+                "y": 0.0,
+                "z": 0.0
+            },
+            {
+                "id": 3,
+                "element": "O",
+                "x": 1.92,
+                "y": 1.10,
+                "z": 0.0
+            },
+            {
+                "id": 4,
+                "element": "O",
+                "x": 1.92,
+                "y": -1.10,
+                "z": 0.0
+            }
+        ],
+        "bonds": [
+            {
+                "from": 0,
+                "to": 1,
+                "type": "single"
+            },
+            {
+                "from": 1,
+                "to": 2,
+                "type": "double"
+            },
+            {
+                "from": 1,
+                "to": 3,
+                "type": "single"
+            },
+            {
+                "from": 1,
+                "to": 4,
+                "type": "single"
+            }
+        ]
+    },
+    {
+        "id": "fe2o3",
+        "formula": "Fe2O3",
+        "commonName": "Iron Oxide (Rust)",
+        "category": "nature",
+        "story": "I'm rust — the coating that forms on iron when it reacts with oxygen and water. Mars gets its red color from massive amounts of me on its surface — Mars is a rusty planet!",
+        "geometry": "trigonal_bipyramidal",
+        "atoms": [
+            {
+                "id": 0,
+                "element": "Fe",
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            {
+                "id": 1,
+                "element": "Fe",
+                "x": 3.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            {
+                "id": 2,
+                "element": "O",
+                "x": 1.5,
+                "y": 1.5,
+                "z": 0.0
+            },
+            {
+                "id": 3,
+                "element": "O",
+                "x": 1.5,
+                "y": -1.5,
+                "z": 0.0
+            },
+            {
+                "id": 4,
+                "element": "O",
+                "x": 1.5,
+                "y": 0.0,
+                "z": 1.5
+            }
+        ],
+        "bonds": [
+            {
+                "from": 0,
+                "to": 2,
+                "type": "single"
+            },
+            {
+                "from": 0,
+                "to": 3,
+                "type": "single"
+            },
+            {
+                "from": 0,
+                "to": 4,
+                "type": "single"
+            },
+            {
+                "from": 1,
+                "to": 2,
+                "type": "single"
+            },
+            {
+                "from": 1,
+                "to": 3,
+                "type": "single"
+            },
+            {
+                "from": 1,
+                "to": 4,
+                "type": "single"
+            }
+        ]
+    },
+    {
+        "id": "nahco3",
+        "formula": "NaHCO3",
+        "commonName": "Baking Soda",
+        "category": "kitchen",
+        "story": "I'm in almost every baked good! When I react with acid, I release CO₂ bubbles that make cakes rise. I'm also great at neutralizing acid — put me on a bee sting to reduce the pain!",
+        "geometry": "trigonal_planar",
+        "atoms": [
+            {
+                "id": 0,
+                "element": "Na",
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            {
+                "id": 1,
+                "element": "H",
+                "x": 1.0,
+                "y": 1.0,
+                "z": 0.0
+            },
+            {
+                "id": 2,
+                "element": "C",
+                "x": 2.5,
+                "y": 0.0,
+                "z": 0.0
+            },
+            {
+                "id": 3,
+                "element": "O",
+                "x": 1.4,
+                "y": 0.0,
+                "z": 0.0
+            },
+            {
+                "id": 4,
+                "element": "O",
+                "x": 3.66,
+                "y": 0.0,
+                "z": 0.0
+            },
+            {
+                "id": 5,
+                "element": "O",
+                "x": 2.5,
+                "y": 1.26,
+                "z": 0.0
+            }
+        ],
+        "bonds": [
+            {
+                "from": 0,
+                "to": 3,
+                "type": "single"
+            },
+            {
+                "from": 3,
+                "to": 2,
+                "type": "single"
+            },
+            {
+                "from": 1,
+                "to": 5,
+                "type": "single"
+            },
+            {
+                "from": 2,
+                "to": 4,
+                "type": "double"
+            },
+            {
+                "from": 2,
+                "to": 5,
+                "type": "single"
+            }
+        ]
+    },
+    {
+        "id": "h2co3",
+        "formula": "H2CO3",
+        "commonName": "Carbonic Acid",
+        "category": "body",
+        "story": "I form when CO₂ dissolves in water — including the water in your blood! I'm the acid in fizzy drinks. I help your body regulate its pH by releasing CO₂ when you breathe.",
+        "geometry": "trigonal_planar",
+        "atoms": [
+            {
+                "id": 0,
+                "element": "C",
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            {
+                "id": 1,
+                "element": "O",
+                "x": 1.21,
+                "y": 0.0,
+                "z": 0.0
+            },
+            {
+                "id": 2,
+                "element": "O",
+                "x": -0.75,
+                "y": 1.10,
+                "z": 0.0
+            },
+            {
+                "id": 3,
+                "element": "O",
+                "x": -0.75,
+                "y": -1.10,
+                "z": 0.0
+            },
+            {
+                "id": 4,
+                "element": "H",
+                "x": -1.72,
+                "y": 1.10,
+                "z": 0.0
+            },
+            {
+                "id": 5,
+                "element": "H",
+                "x": -1.72,
+                "y": -1.10,
+                "z": 0.0
+            }
+        ],
+        "bonds": [
+            {
+                "from": 0,
+                "to": 1,
+                "type": "double"
+            },
+            {
+                "from": 0,
+                "to": 2,
+                "type": "single"
+            },
+            {
+                "from": 0,
+                "to": 3,
+                "type": "single"
+            },
+            {
+                "from": 2,
+                "to": 4,
+                "type": "single"
+            },
+            {
+                "from": 3,
+                "to": 5,
+                "type": "single"
+            }
+        ]
+    },
+    {
+        "id": "cl2",
+        "formula": "Cl2",
+        "commonName": "Chlorine Gas",
+        "category": "nature",
+        "story": "I'm the gas that keeps swimming pools clean by killing bacteria. On its own I'm very dangerous. Bonded to sodium as NaCl however, I'm harmless table salt!",
+        "geometry": "linear",
+        "atoms": [
+            {
+                "id": 0,
+                "element": "Cl",
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            {
+                "id": 1,
+                "element": "Cl",
+                "x": 1.99,
+                "y": 0.0,
+                "z": 0.0
+            }
+        ],
+        "bonds": [
+            {
+                "from": 0,
+                "to": 1,
+                "type": "single"
+            }
+        ]
+    },
+    {
+        "id": "aspirin",
+        "formula": "C9H8O4",
+        "commonName": "Aspirin",
+        "category": "body",
+        "story": "I was invented in 1897 and became one of the world's most common medicines. I was originally extracted from willow tree bark! I block a specific enzyme to reduce pain and fever.",
+        "geometry": "ring",
+        "atoms": [
+            {
+                "id": 0,
+                "element": "C",
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            {
+                "id": 1,
+                "element": "C",
+                "x": 1.40,
+                "y": 0.0,
+                "z": 0.0
+            },
+            {
+                "id": 2,
+                "element": "C",
+                "x": 2.10,
+                "y": 1.21,
+                "z": 0.0
+            },
+            {
+                "id": 3,
+                "element": "C",
+                "x": 1.40,
+                "y": 2.42,
+                "z": 0.0
+            },
+            {
+                "id": 4,
+                "element": "C",
+                "x": 0.0,
+                "y": 2.42,
+                "z": 0.0
+            },
+            {
+                "id": 5,
+                "element": "C",
+                "x": -0.70,
+                "y": 1.21,
+                "z": 0.0
+            },
+            {
+                "id": 6,
+                "element": "C",
+                "x": 2.10,
+                "y": 3.63,
+                "z": 0.0
+            },
+            {
+                "id": 7,
+                "element": "O",
+                "x": 1.40,
+                "y": 4.84,
+                "z": 0.0
+            },
+            {
+                "id": 8,
+                "element": "O",
+                "x": 3.50,
+                "y": 3.63,
+                "z": 0.0
+            },
+            {
+                "id": 9,
+                "element": "O",
+                "x": -0.70,
+                "y": -1.21,
+                "z": 0.0
+            },
+            {
+                "id": 10,
+                "element": "O",
+                "x": -2.10,
+                "y": -1.21,
+                "z": 0.0
+            },
+            {
+                "id": 11,
+                "element": "C",
+                "x": -2.80,
+                "y": 0.0,
+                "z": 0.0
+            }
+        ],
+        "bonds": [
+            {
+                "from": 0,
+                "to": 1,
+                "type": "double"
+            },
+            {
+                "from": 1,
+                "to": 2,
+                "type": "single"
+            },
+            {
+                "from": 2,
+                "to": 3,
+                "type": "double"
+            },
+            {
+                "from": 3,
+                "to": 4,
+                "type": "single"
+            },
+            {
+                "from": 4,
+                "to": 5,
+                "type": "double"
+            },
+            {
+                "from": 5,
+                "to": 0,
+                "type": "single"
+            },
+            {
+                "from": 3,
+                "to": 6,
+                "type": "single"
+            },
+            {
+                "from": 6,
+                "to": 7,
+                "type": "single"
+            },
+            {
+                "from": 6,
+                "to": 8,
+                "type": "double"
+            },
+            {
+                "from": 0,
+                "to": 9,
+                "type": "single"
+            },
+            {
+                "from": 9,
+                "to": 10,
+                "type": "single"
+            },
+            {
+                "from": 10,
+                "to": 11,
+                "type": "single"
+            }
+        ]
+    },
+    {
+        "id": "acetic_acid",
+        "formula": "CH3COOH",
+        "commonName": "Vinegar (Acetic Acid)",
+        "category": "kitchen",
+        "story": "I'm the sour smell of vinegar! Bacteria make me when they ferment alcohol. I'm used in salad dressings, pickling, and cleaning — one of the most useful acids in your kitchen.",
+        "geometry": "trigonal_planar",
+        "atoms": [
+            {
+                "id": 0,
+                "element": "C",
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            {
+                "id": 1,
+                "element": "C",
+                "x": 1.54,
+                "y": 0.0,
+                "z": 0.0
+            },
+            {
+                "id": 2,
+                "element": "O",
+                "x": 2.31,
+                "y": 1.10,
+                "z": 0.0
+            },
+            {
+                "id": 3,
+                "element": "O",
+                "x": 2.31,
+                "y": -1.10,
+                "z": 0.0
+            },
+            {
+                "id": 4,
+                "element": "H",
+                "x": -0.38,
+                "y": 0.5,
+                "z": 0.89
+            },
+            {
+                "id": 5,
+                "element": "H",
+                "x": -0.38,
+                "y": 0.5,
+                "z": -0.89
+            },
+            {
+                "id": 6,
+                "element": "H",
+                "x": -0.38,
+                "y": -1.0,
+                "z": 0.0
+            },
+            {
+                "id": 7,
+                "element": "H",
+                "x": 3.25,
+                "y": -1.10,
+                "z": 0.0
+            }
+        ],
+        "bonds": [
+            {
+                "from": 0,
+                "to": 1,
+                "type": "single"
+            },
+            {
+                "from": 1,
+                "to": 2,
+                "type": "double"
+            },
+            {
+                "from": 1,
+                "to": 3,
+                "type": "single"
+            },
+            {
+                "from": 0,
+                "to": 4,
+                "type": "single"
+            },
+            {
+                "from": 0,
+                "to": 5,
+                "type": "single"
+            },
+            {
+                "from": 0,
+                "to": 6,
+                "type": "single"
+            },
+            {
+                "from": 3,
+                "to": 7,
+                "type": "single"
+            }
+        ]
+    },
+    {
+        "id": "sucrose",
+        "formula": "C12H22O11",
+        "commonName": "Sugar (Sucrose)",
+        "category": "kitchen",
+        "story": "I'm made of glucose and fructose joined together. Every spoonful of table sugar is me. Your tongue has special taste receptors that recognize my shape and scream 'sweet!' to your brain.",
+        "geometry": "ring",
+        "atoms": [
+            {
+                "id": 0,
+                "element": "C",
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            {
+                "id": 1,
+                "element": "C",
+                "x": 1.54,
+                "y": 0.0,
+                "z": 0.0
+            },
+            {
+                "id": 2,
+                "element": "C",
+                "x": 2.31,
+                "y": 1.26,
+                "z": 0.0
+            },
+            {
+                "id": 3,
+                "element": "C",
+                "x": 1.54,
+                "y": 2.52,
+                "z": 0.0
+            },
+            {
+                "id": 4,
+                "element": "C",
+                "x": 0.0,
+                "y": 2.52,
+                "z": 0.0
+            },
+            {
+                "id": 5,
+                "element": "O",
+                "x": -0.77,
+                "y": 1.26,
+                "z": 0.0
+            },
+            {
+                "id": 6,
+                "element": "C",
+                "x": 4.0,
+                "y": 0.0,
+                "z": 0.5
+            },
+            {
+                "id": 7,
+                "element": "C",
+                "x": 5.54,
+                "y": 0.0,
+                "z": 0.5
+            },
+            {
+                "id": 8,
+                "element": "C",
+                "x": 6.31,
+                "y": 1.26,
+                "z": 0.5
+            },
+            {
+                "id": 9,
+                "element": "C",
+                "x": 5.54,
+                "y": 2.52,
+                "z": 0.5
+            },
+            {
+                "id": 10,
+                "element": "O",
+                "x": 4.0,
+                "y": 2.52,
+                "z": 0.5
+            },
+            {
+                "id": 11,
+                "element": "O",
+                "x": 3.0,
+                "y": 1.26,
+                "z": 0.5
+            },
+            {
+                "id": 12,
+                "element": "O",
+                "x": -0.5,
+                "y": -1.0,
+                "z": 0.0
+            },
+            {
+                "id": 13,
+                "element": "O",
+                "x": 2.04,
+                "y": -1.0,
+                "z": 0.0
+            },
+            {
+                "id": 14,
+                "element": "O",
+                "x": 7.85,
+                "y": 1.26,
+                "z": 0.5
+            }
+        ],
+        "bonds": [
+            {
+                "from": 0,
+                "to": 1,
+                "type": "single"
+            },
+            {
+                "from": 1,
+                "to": 2,
+                "type": "single"
+            },
+            {
+                "from": 2,
+                "to": 3,
+                "type": "single"
+            },
+            {
+                "from": 3,
+                "to": 4,
+                "type": "single"
+            },
+            {
+                "from": 4,
+                "to": 5,
+                "type": "single"
+            },
+            {
+                "from": 5,
+                "to": 0,
+                "type": "single"
+            },
+            {
+                "from": 6,
+                "to": 7,
+                "type": "single"
+            },
+            {
+                "from": 7,
+                "to": 8,
+                "type": "single"
+            },
+            {
+                "from": 8,
+                "to": 9,
+                "type": "single"
+            },
+            {
+                "from": 9,
+                "to": 10,
+                "type": "single"
+            },
+            {
+                "from": 10,
+                "to": 11,
+                "type": "single"
+            },
+            {
+                "from": 11,
+                "to": 6,
+                "type": "single"
+            },
+            {
+                "from": 2,
+                "to": 11,
+                "type": "single"
+            },
+            {
+                "from": 0,
+                "to": 12,
+                "type": "single"
+            },
+            {
+                "from": 1,
+                "to": 13,
+                "type": "single"
+            },
+            {
+                "from": 8,
+                "to": 14,
+                "type": "single"
+            }
+        ]
+    },
+    {
+        "id": "acetone",
+        "formula": "C3H6O",
+        "commonName": "Acetone",
+        "category": "kitchen",
+        "story": "I'm the active ingredient in nail polish remover! I'm a powerful solvent that can dissolve many plastics. Your body even makes tiny amounts of me when you burn fat for energy.",
+        "geometry": "trigonal_planar",
+        "atoms": [
+            {
+                "id": 0,
+                "element": "C",
+                "x": -1.54,
+                "y": 0.0,
+                "z": 0.0
+            },
+            {
+                "id": 1,
+                "element": "C",
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            {
+                "id": 2,
+                "element": "C",
+                "x": 1.54,
+                "y": 0.0,
+                "z": 0.0
+            },
+            {
+                "id": 3,
+                "element": "O",
+                "x": 0.0,
+                "y": 1.22,
+                "z": 0.0
+            },
+            {
+                "id": 4,
+                "element": "H",
+                "x": -1.92,
+                "y": 0.5,
+                "z": 0.89
+            },
+            {
+                "id": 5,
+                "element": "H",
+                "x": -1.92,
+                "y": 0.5,
+                "z": -0.89
+            },
+            {
+                "id": 6,
+                "element": "H",
+                "x": -1.92,
+                "y": -1.0,
+                "z": 0.0
+            },
+            {
+                "id": 7,
+                "element": "H",
+                "x": 1.92,
+                "y": 0.5,
+                "z": 0.89
+            },
+            {
+                "id": 8,
+                "element": "H",
+                "x": 1.92,
+                "y": 0.5,
+                "z": -0.89
+            },
+            {
+                "id": 9,
+                "element": "H",
+                "x": 1.92,
+                "y": -1.0,
+                "z": 0.0
+            }
+        ],
+        "bonds": [
+            {
+                "from": 0,
+                "to": 1,
+                "type": "single"
+            },
+            {
+                "from": 1,
+                "to": 2,
+                "type": "single"
+            },
+            {
+                "from": 1,
+                "to": 3,
+                "type": "double"
+            },
+            {
+                "from": 0,
+                "to": 4,
+                "type": "single"
+            },
+            {
+                "from": 0,
+                "to": 5,
+                "type": "single"
+            },
+            {
+                "from": 0,
+                "to": 6,
+                "type": "single"
+            },
+            {
+                "from": 2,
+                "to": 7,
+                "type": "single"
+            },
+            {
+                "from": 2,
+                "to": 8,
+                "type": "single"
+            },
+            {
+                "from": 2,
+                "to": 9,
+                "type": "single"
+            }
+        ]
+    },
+    {
+        "id": "citric_acid",
+        "formula": "C6H8O7",
+        "commonName": "Citric Acid",
+        "category": "kitchen",
+        "story": "I'm what makes lemons and limes taste sour! I'm also added to sodas and candy for tang — and you produce me naturally when your cells make energy.",
+        "geometry": "tetrahedral",
+        "atoms": [
+            {
+                "id": 0,
+                "element": "C",
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            {
+                "id": 1,
+                "element": "C",
+                "x": 1.54,
+                "y": 0.0,
+                "z": 0.0
+            },
+            {
+                "id": 2,
+                "element": "C",
+                "x": 2.31,
+                "y": 1.26,
+                "z": 0.0
+            },
+            {
+                "id": 3,
+                "element": "C",
+                "x": 1.54,
+                "y": 2.52,
+                "z": 0.0
+            },
+            {
+                "id": 4,
+                "element": "C",
+                "x": 0.0,
+                "y": 2.52,
+                "z": 0.0
+            },
+            {
+                "id": 5,
+                "element": "C",
+                "x": 2.31,
+                "y": 0.0,
+                "z": 1.26
+            },
+            {
+                "id": 6,
+                "element": "O",
+                "x": -0.75,
+                "y": 1.10,
+                "z": 0.0
+            },
+            {
+                "id": 7,
+                "element": "O",
+                "x": 0.75,
+                "y": -1.10,
+                "z": 0.0
+            },
+            {
+                "id": 8,
+                "element": "O",
+                "x": 3.75,
+                "y": 1.26,
+                "z": 0.0
+            },
+            {
+                "id": 9,
+                "element": "O",
+                "x": 2.31,
+                "y": 3.62,
+                "z": 0.0
+            },
+            {
+                "id": 10,
+                "element": "O",
+                "x": -0.75,
+                "y": 3.62,
+                "z": 0.0
+            },
+            {
+                "id": 11,
+                "element": "O",
+                "x": 3.75,
+                "y": 0.0,
+                "z": 1.26
+            },
+            {
+                "id": 12,
+                "element": "O",
+                "x": 1.56,
+                "y": 0.0,
+                "z": 2.52
+            }
+        ],
+        "bonds": [
+            {
+                "from": 0,
+                "to": 1,
+                "type": "single"
+            },
+            {
+                "from": 1,
+                "to": 2,
+                "type": "single"
+            },
+            {
+                "from": 2,
+                "to": 3,
+                "type": "single"
+            },
+            {
+                "from": 3,
+                "to": 4,
+                "type": "single"
+            },
+            {
+                "from": 1,
+                "to": 5,
+                "type": "single"
+            },
+            {
+                "from": 0,
+                "to": 6,
+                "type": "double"
+            },
+            {
+                "from": 0,
+                "to": 7,
+                "type": "single"
+            },
+            {
+                "from": 2,
+                "to": 8,
+                "type": "single"
+            },
+            {
+                "from": 3,
+                "to": 9,
+                "type": "double"
+            },
+            {
+                "from": 4,
+                "to": 10,
+                "type": "double"
+            },
+            {
+                "from": 5,
+                "to": 11,
+                "type": "double"
+            },
+            {
+                "from": 5,
+                "to": 12,
+                "type": "single"
+            }
+        ]
+    },
+    {
+        "id": "cellulose",
+        "formula": "C6H10O5",
+        "commonName": "Cellulose",
+        "category": "nature",
+        "story": "I'm what plants use to build their cell walls — I make wood hard and paper possible. Humans can't digest me (that's dietary fiber!), but termites and cows can.",
+        "geometry": "ring",
+        "atoms": [
+            {
+                "id": 0,
+                "element": "C",
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            {
+                "id": 1,
+                "element": "C",
+                "x": 1.54,
+                "y": 0.0,
+                "z": 0.0
+            },
+            {
+                "id": 2,
+                "element": "C",
+                "x": 2.31,
+                "y": 1.26,
+                "z": 0.0
+            },
+            {
+                "id": 3,
+                "element": "C",
+                "x": 1.54,
+                "y": 2.52,
+                "z": 0.0
+            },
+            {
+                "id": 4,
+                "element": "C",
+                "x": 0.0,
+                "y": 2.52,
+                "z": 0.0
+            },
+            {
+                "id": 5,
+                "element": "O",
+                "x": -0.77,
+                "y": 1.26,
+                "z": 0.0
+            },
+            {
+                "id": 6,
+                "element": "O",
+                "x": -0.5,
+                "y": -1.0,
+                "z": 0.0
+            },
+            {
+                "id": 7,
+                "element": "O",
+                "x": 3.85,
+                "y": 1.26,
+                "z": 0.0
+            },
+            {
+                "id": 8,
+                "element": "O",
+                "x": 2.31,
+                "y": 3.78,
+                "z": 0.0
+            },
+            {
+                "id": 9,
+                "element": "O",
+                "x": -0.5,
+                "y": 3.52,
+                "z": 0.0
+            }
+        ],
+        "bonds": [
+            {
+                "from": 0,
+                "to": 1,
+                "type": "single"
+            },
+            {
+                "from": 1,
+                "to": 2,
+                "type": "single"
+            },
+            {
+                "from": 2,
+                "to": 3,
+                "type": "single"
+            },
+            {
+                "from": 3,
+                "to": 4,
+                "type": "single"
+            },
+            {
+                "from": 4,
+                "to": 5,
+                "type": "single"
+            },
+            {
+                "from": 5,
+                "to": 0,
+                "type": "single"
+            },
+            {
+                "from": 0,
+                "to": 6,
+                "type": "single"
+            },
+            {
+                "from": 2,
+                "to": 7,
+                "type": "single"
+            },
+            {
+                "from": 3,
+                "to": 8,
+                "type": "single"
+            },
+            {
+                "from": 4,
+                "to": 9,
+                "type": "single"
+            }
+        ]
+    }
+]

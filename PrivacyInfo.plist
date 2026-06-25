@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>NSCameraUsageDescription</key>
+    <string>MolecuLens uses your camera to show 3D molecules floating in the real world through augmented reality.</string>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>MolecuLens uses your microphone so you can speak a molecule name and see it appear in AR.</string>
+    <key>NSSpeechRecognitionUsageDescription</key>
+    <string>MolecuLens uses speech recognition to turn what you say into a molecule formula.</string>
+</dict>
+</plist>
